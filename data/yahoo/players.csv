@@ -1,12 +1,12 @@
 player_id,name,nba_team,positions,status
-3704,LeBron James,PHI,"SF,PF",
+3704,LeBron James,PHI,"SF,PF",O
 4244,Kevin Durant,HOU,"SG,SF,PF",
 4472,Brook Lopez,LAC,C,
-4563,James Harden,CLE,"PG,SG",
+4563,James Harden,CLE,"PG,SG",Q
 4612,Stephen Curry,GSW,PG,O
-4614,DeMar DeRozan,DEN,"SF,PF",Q
+4614,DeMar DeRozan,DEN,"SF,PF",
 4622,Jrue Holiday,POR,"PG,SG",
-4725,Paul George,BOS,"SF,PF",P
+4725,Paul George,BOS,"SF,PF",
 4840,Kyrie Irving,DAL,"PG,SG",
 4886,Jonas Valančiūnas,DEN,C,NA
 4892,Klay Thompson,MIA,"SG,SF",
@@ -19,18 +19,18 @@ player_id,name,nba_team,positions,status
 5012,Damian Lillard,POR,PG,O
 5069,Draymond Green,GSW,"PF,C",
 5161,CJ McCollum,ATL,"PG,SG",O
-5185,Giannis Antetokounmpo,MIA,"PF,C",Q
+5185,Giannis Antetokounmpo,MIA,"PF,C",
 5187,Dennis Schröder,CHA,"PG,SG",O
-5197,Rudy Gobert,MIN,C,
+5197,Rudy Gobert,MIN,C,O
 5292,Andrew Wiggins,MIA,"SG,SF,PF",
-5294,Joel Embiid,PHI,C,
-5295,Aaron Gordon,DEN,"PF,C",Q
+5294,Joel Embiid,PHI,C,O
+5295,Aaron Gordon,DEN,"PF,C",
 5318,Julius Randle,BKN,PF,
 5324,Zach LaVine,SAC,"PG,SG,SF",O
 5327,Jusuf Nurkić,UTA,C,
 5350,Jerami Grant,MEM,"SF,PF",O
 5352,Nikola Jokić,DEN,C,
-5432,Karl-Anthony Towns,NYK,"PF,C",
+5432,Karl-Anthony Towns,NYK,"PF,C",O
 5464,Kristaps Porziņģis,GSW,C,O
 5465,Mario Hezonja,CLE,"SF,PF",
 5471,Myles Turner,MIL,C,O
@@ -38,19 +38,19 @@ player_id,name,nba_team,positions,status
 5475,Kelly Oubre Jr.,IND,"SF,PF",
 5482,Bobby Portis,MIA,"PF,C",
 5506,Norman Powell,CHI,"SG,SF",O
-5582,T.J. McConnell,IND,PG,Q
+5582,T.J. McConnell,IND,PG,O
 5600,Ben Simmons,SAC,PG,OFS
-5601,Brandon Ingram,LAC,"SG,SF,PF",
+5601,Brandon Ingram,LAC,"SG,SF,PF",O
 5602,Jaylen Brown,PHI,"SG,SF,PF",O
 5636,Kris Dunn,LAC,"PG,SG",
-5638,Jamal Murray,DEN,PG,Q
+5638,Jamal Murray,DEN,PG,
 5640,Jakob Poeltl,TOR,C,
 5642,Domantas Sabonis,SAC,"PF,C",
 5658,Pascal Siakam,IND,"PF,C",
-5660,Dejounte Murray,NOP,"PG,SG",O
+5660,Dejounte Murray,PHX,"PG,SG",O
 5663,Ivica Zubac,IND,C,
 5681,Georges Niang,GSW,PF,
-5727,Fred VanVleet,HOU,PG,
+5727,Fred VanVleet,HOU,PG,P
 5747,Derrick Jones Jr.,LAC,"SF,PF",
 5754,Alex Caruso,OKC,"SG,SF",
 5765,Jayson Tatum,BOS,"SF,PF",
@@ -64,7 +64,7 @@ player_id,name,nba_team,positions,status
 5836,OG Anunoby,NYK,"SF,PF",
 5840,Kyle Kuzma,MIL,"SF,PF",
 5842,Derrick White,BOS,"PG,SG",
-5843,Josh Hart,NYK,"SG,SF",Q
+5843,Josh Hart,NYK,"SG,SF",
 5856,Isaiah Hartenstein,OKC,C,
 5858,Dillon Brooks,PHX,"SF,PF",
 5958,Deandre Ayton,WAS,C,
@@ -79,14 +79,14 @@ player_id,name,nba_team,positions,status
 6023,Miles Bridges,PHX,PF,
 6025,Michael Porter Jr.,BKN,"SF,PF",
 6028,Donte DiVincenzo,MIN,"SG,SF",O
-6030,Kevin Huerter,DET,"SG,SF",Q
+6030,Kevin Huerter,DET,"SG,SF",
 6032,Grayson Allen,CHA,"SG,SF",
 6035,Anfernee Simons,PHI,"PG,SG",
 6036,Moritz Wagner,BKN,C,O
 6038,Robert Williams III,POR,C,Q
 6044,Jalen Brunson,NYK,PG,
 6047,Mitchell Robinson,BOS,C,
-6057,De'Anthony Melton,GSW,"PG,SG",Q
+6057,De'Anthony Melton,GSW,"PG,SG",
 6058,Svi Mykhailiuk,UTA,"SG,SF",O
 6073,Duncan Robinson,DET,"SG,SF",
 6076,Kenrich Williams,OKC,"PF,C",
@@ -94,68 +94,68 @@ player_id,name,nba_team,positions,status
 6164,Ja Morant,POR,PG,
 6165,RJ Barrett,TOR,"SG,SF,PF",O
 6166,De'Andre Hunter,SAC,"SF,PF",
-6167,Darius Garland,LAC,PG,
+6167,Darius Garland,LAC,PG,Q
 6169,Coby White,CHA,"PG,SG",
 6170,Jaxson Hayes,UTA,C,
-6171,Rui Hachimura,LAC,"SF,PF",
+6171,Rui Hachimura,LAC,"SF,PF",O
 6173,Cameron Johnson,DEN,"SF,PF",
 6174,P.J. Washington,DAL,"PF,C",
 6175,Tyler Herro,MIL,"PG,SG",
 6205,Nickeil Alexander-Walker,ATL,"PG,SG",
-6208,Matisse Thybulle,LAL,"SG,SF",
+6208,Matisse Thybulle,LAL,"SG,SF",O
 6212,Ty Jerome,MEM,"PG,SG",
 6216,Jordan Poole,NOP,"PG,SG",
 6217,Keldon Johnson,SAS,"SF,PF",
-6218,Kevin Porter Jr.,ORL,"PG,SG",Q
+6218,Kevin Porter Jr.,ORL,"PG,SG",
 6219,Nic Claxton,CHI,C,
 6226,Daniel Gafford,DAL,C,
 6253,Naz Reid,CHA,"PF,C",
 6254,Luguentz Dort,ATL,"SG,SF",
 6256,Dean Wade,PHI,"SF,PF",O
 6267,Max Strus,LAC,"SF,PF",
-6275,Caleb Martin,DAL,"SF,PF",D
+6275,Caleb Martin,DAL,"SF,PF",O
 6355,Anthony Edwards,MIN,"PG,SG",O
 6395,LaMelo Ball,MIN,PG,O
 6396,Patrick Williams,CHI,"SF,PF",
 6398,Onyeka Okongwu,ATL,C,
 6400,Obi Toppin,IND,"SF,PF",
-6401,Deni Avdija,POR,"SG,SF,PF",Q
+6401,Deni Avdija,POR,"SG,SF,PF",
 6402,Jalen Smith,CHI,"PF,C",
 6403,Devin Vassell,SAS,"SG,SF",
 6404,Tyrese Haliburton,IND,"PG,SG",O
 6406,Aaron Nesmith,IND,"SG,SF",
-6408,Isaiah Stewart,MEM,"PF,C",Q
+6408,Isaiah Stewart,MEM,"PF,C",
 6411,Saddiq Bey,NOP,"SF,PF",
 6412,Precious Achiuwa,SAC,"PF,C",
 6413,Tyrese Maxey,PHI,PG,
-6417,Immanuel Quickley,TOR,"PG,SG",
+6417,Immanuel Quickley,TOR,"PG,SG",O
 6418,Payton Pritchard,BOS,PG,
 6420,Jaden McDaniels,MIN,SF,
 6422,Desmond Bane,ORL,"SG,SF",
 6433,Tre Jones,CHI,"PG,SG",
 6441,Isaiah Joe,DET,"SG,SF",
-6450,Paul Reed,DET,"PF,C",Q
+6450,Paul Reed,DET,"PF,C",
 6499,Naji Marshall,DAL,"SG,SF,PF",
 6512,Cade Cunningham,DET,"PG,SG",O
-6513,Jalen Green,PHX,"SG,SF",
+6513,Jalen Green,NOP,"SG,SF",O
 6514,Evan Mobley,CLE,"PF,C",O
-6515,Scottie Barnes,TOR,"SF,PF,C",
+6515,Scottie Barnes,TOR,"SF,PF,C",O
 6516,Jalen Suggs,ORL,"PG,SG",
-6548,Josh Giddey,CHI,"PG,SG",P
+6548,Josh Giddey,CHI,"PG,SG",
 6549,Jonathan Kuminga,MIN,"SF,PF",
 6550,Franz Wagner,ORL,"SF,PF",
 6551,Davion Mitchell,MIA,PG,
 6552,Ziaire Williams,LAL,"SG,SF",
 6556,Moses Moody,GSW,"SG,SF,PF",O
 6558,Alperen Şengün,HOU,"PF,C",
-6559,Trey Murphy III,NOP,"SG,SF",Q
+6559,Trey Murphy III,NOP,"SG,SF",
 6562,Jalen Johnson,ATL,"SF,PF",
 6564,Isaiah Jackson,LAC,C,
 6567,Quentin Grimes,LAL,"SG,SF",
 6568,Bones Hyland,MIN,"PG,SG",
 6571,Day'Ron Sharpe,BKN,C,
 6572,Santi Aldama,DAL,PF,
-6577,Herbert Jones,NOP,"SG,SF",Q
+6577,Herbert Jones,NOP,"SG,SF",O
 6578,Miles McBride,NYK,"PG,SG",
 6580,Ayo Dosunmu,MIN,"PG,SG",
 6581,Neemias Queta,BOS,C,
@@ -170,7 +170,7 @@ player_id,name,nba_team,positions,status
 6692,Chet Holmgren,OKC,"PF,C",O
 6693,Jabari Smith Jr.,HOU,"PF,C",
 6694,Keegan Murray,SAC,"SF,PF",
-6696,Bennedict Mathurin,NOP,"SG,SF",
+6696,Bennedict Mathurin,NOP,"SG,SF",O
 6697,Shaedon Sharpe,POR,"PG,SG",O
 6698,Dyson Daniels,ATL,"SG,SF",
 6702,Jalen Williams,OKC,"SF,PF",O
@@ -178,7 +178,7 @@ player_id,name,nba_team,positions,status
 6705,Mark Williams,PHX,C,O
 6707,Tari Eason,HOU,"SG,SF,PF",
 6709,Jake LaRavia,LAL,"SF,PF",
-6711,Christian Braun,DEN,"SG,SF,PF",Q
+6711,Christian Braun,DEN,"SG,SF,PF",
 6712,Walker Kessler,LAL,C,
 6720,Peyton Watson,CLE,"SF,PF",
 6721,Andrew Nembhard,IND,"PG,SG",
@@ -186,17 +186,17 @@ player_id,name,nba_team,positions,status
 6733,Moussa Diabaté,CHA,C,
 6734,Ryan Rollins,MIL,"PG,SG",
 6742,Karlo Matković,NOP,"PF,C",
-6745,Gui Santos,GSW,"SF,PF",Q
+6745,Gui Santos,GSW,"SF,PF",
 6751,Collin Gillespie,PHX,"PG,SG",
 6753,Keon Ellis,BKN,"SG,SF",
 6754,Julian Champagnie,SAS,"SF,PF",
 6757,Scotty Pippen Jr.,MEM,PG,O
-6776,Quenton Jackson,IND,"PG,SG",
+6776,Quenton Jackson,IND,"PG,SG",Q
 10048,Scoot Henderson,POR,PG,
-10050,Leonard Miller,CHI,"SF,PF",Q
+10050,Leonard Miller,CHI,"SF,PF",P
 10065,Toumani Camara,POR,"SF,PF",
-10092,Jaime Jaquez Jr.,MIL,"SG,SF,PF",Q
-10094,Victor Wembanyama,SAS,C,Q
+10092,Jaime Jaquez Jr.,MIL,"SG,SF,PF",
+10094,Victor Wembanyama,SAS,C,
 10095,Anthony Black,ORL,"PG,SG,SF",
 10096,Ausar Thompson,DET,"SG,SF,PF",
 10097,Dereck Lively II,DAL,C,O
@@ -205,7 +205,7 @@ player_id,name,nba_team,positions,status
 10104,Brandon Miller,CHA,"SF,PF",
 10107,Cason Wallace,OKC,"PG,SG,SF",O
 10108,Amen Thompson,HOU,"PG,SG,SF",
-10115,Brandin Podziemski,GSW,"PG,SG",Q
+10115,Brandin Podziemski,GSW,"PG,SG",
 10121,Noah Clowney,BKN,"PF,C",
 10122,Brice Sensabaugh,UTA,"SG,SF,PF",
 10265,Matas Buzelis,CHI,"SF,PF",
@@ -217,14 +217,14 @@ player_id,name,nba_team,positions,status
 10279,Jaylon Tyson,CLE,"SG,SF,PF",
 10280,Terrence Shannon Jr.,MIN,"SG,SF",
 10285,Donovan Clingan,POR,C,
-10287,Zach Edey,MEM,C,O
+10287,Zach Edey,MEM,C,
 10288,Reed Sheppard,HOU,"PG,SG",
-10289,Yves Missi,NOP,C,Q
-10290,Stephon Castle,SAS,"PG,SG",
+10289,Yves Missi,NOP,C,
+10290,Stephon Castle,SAS,"PG,SG",O
 10294,Alex Sarr,WAS,C,
 10296,Zaccharie Risacher,DAL,"SF,PF",
-10304,Ajay Mitchell,OKC,"PG,SG,SF",
-10312,Pelle Larsson,MIA,"SG,SF",Q
+10304,Ajay Mitchell,OKC,"PG,SG,SF",Q
+10312,Pelle Larsson,MIA,"SG,SF",
 10313,Oso Ighodaro,PHX,C,
 10315,Kyle Filipowski,UTA,"PF,C",
 10316,Daniss Jenkins,DET,"PG,SG",
@@ -232,8 +232,8 @@ player_id,name,nba_team,positions,status
 10333,Jamal Shead,TOR,PG,
 10340,Jaylen Wells,MEM,"SG,SF",
 10440,Jeremiah Fears,NOP,"PG,SG",
-10441,Yanic Konan Niederhäuser,LAC,C,Q
-10443,Collin Murray-Boyles,TOR,"PF,C",
+10441,Yanic Konan Niederhäuser,LAC,C,O
+10443,Collin Murray-Boyles,TOR,"PF,C",O
 10444,Derik Queen,NOP,"PF,C",
 10445,Egor Dëmin,BKN,"PG,SG",
 10447,Khaman Maluach,PHX,C,
@@ -245,14 +245,14 @@ player_id,name,nba_team,positions,status
 10461,Walter Clayton Jr.,DAL,"PG,SG",
 10462,Ace Bailey,UTA,"SF,PF",
 10465,Cedric Coward,MEM,"SG,SF",
-10467,Dylan Harper,SAS,"PG,SG,SF",Q
+10467,Dylan Harper,SAS,"PG,SG,SF",
 10468,Cooper Flagg,DAL,"SG,SF,PF",
 10472,Tyrese Proctor,CLE,"PG,SG",
 10476,Ryan Kalkbrenner,CHA,C,
-10496,Maxime Raynaud,SAC,C,O
+10496,Maxime Raynaud,SAC,C,
 10510,Dylan Cardwell,SAC,"PF,C",
 10565,Bez Mbeng,MIA,"PG,SG",NA
-10570,Allen Graves,TOR,PF,Q
+10570,Allen Graves,TOR,PF,
 10571,Yaxel Lendeborg,GSW,"SF,PF",
 10572,Morez Johnson Jr.,DAL,PF,
 10573,Bennett Stirtz,OKC,PG,
@@ -260,7 +260,7 @@ player_id,name,nba_team,positions,status
 10575,Christian Anderson Jr.,CHA,PG,
 10576,Brayden Burries,MIL,SG,
 10577,Hannes Steinbach,CHA,PF,
-10579,Aday Mara,OKC,C,O
+10579,Aday Mara,OKC,C,
 10580,Dailyn Swain,CHI,SF,
 10581,Nate Ament,MIL,SF,
 10582,Darius Acuff Jr.,SAC,PG,
